@@ -158,6 +158,9 @@ Maintenant, je dois créer une nouvelle adresse e-mail et l'optimiser avec le m�
 
 Suite à la recommandation de Robin, j'ai commencé à travailler sur Twine afin de créer un schéma de la progression que j'imagine pour les joueurs de mon ARG. Cela va m'aider à visualiser mon projet de manière schématique, mais aussi peut-être à présenter mon idée aux autres.
 
+![Screenshot 7](images/screenshot7.png)
+
+**Site web**
 
 J'ai également créé un prototype de logo pour le site des théoriciens du complot.
 
