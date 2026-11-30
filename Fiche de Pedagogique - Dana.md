@@ -120,6 +120,59 @@ Je pense qu'une ou deux vidéos, quatre sites, un jeu et un bot mail pourraient 
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+### 30/11/2026
+
+- **Ce que j'ai fait :**
+
+**Animation 3D**
+
+J'ai enfin terminé mon animation 3D. Mon idée était de créer une animation, de l'enregistrer en basse résolution avec un fond transparent, puis de la transformer en GIF. Mais c'était beaucoup plus compliqué que ce que je pensais.
+
+![My gif](images/gif_pyramind.gif)
+
+J'ai essayé plusieurs méthodes pour faire le rendu de mon animation avec un fond transparent : PNG, QuickTime Animation, RGBA… Mais chaque solution avait ses problèmes. QuickTime fonctionnait, mais il est peu compatible avec les navigateurs, ce qui n'est pas idéal pour un ARG basé sur le web.
+
+J'ai ensuite essayé de convertir l'animation en GIF avec transparence, mais aucun des convertisseurs en ligne ni DaVinci Resolve n'a réussi à conserver la transparence.
+
+Finalement, j'ai opté pour une simple boucle vidéo avec du code, et ça semble fonctionner ! Le seul problème, ce sont les fenêtres contextuelles agaçantes qui apparaissent quand on passe la souris dessus.
+
+![Screenshot 4](images/screenshot4.png)
+
+La raison pour laquelle je voulais obtenir cet effet pixelisé, c'est que j'ai vu un effet similaire dans des jeux vidéo : on voit clairement qu'il s'agit de 3D, mais avec un filtre, le résultat ressemble aussi à une animation en pixel art très complexe. C'est le genre de chose que j'ai pu voir, par exemple, dans **NO SKIN**.
+
+---
+
+**Mail bot**
+
+D'un autre côté, j'ai testé mon idée de bot mail et ça fonctionne !
+J'ai utilisé Google Apps Script et l'une de mes adresses e-mail que j'utilise rarement. J'ai écrit un code pour définir les mots-clés auxquels le bot doit réagir et les réponses qu'il doit envoyer. J'ai réussi à le faire répondre aussi bien à des mots-clés qu'à des phrases entières.
+
+![Screenshot 5](images/screenshot5.png)
+
+Il lui faut un peu de temps pour vérifier les e-mails et répondre : il le fait environ une fois par minute. Mais tout est automatique !
+Maintenant, je dois créer une nouvelle adresse e-mail et l'optimiser avec le même code.
+
+![Screenshot 6](images/screenshot6.png)
+
+---
+**Twine**
+
+Suite à la recommandation de Robin, j'ai commencé à travailler sur Twine afin de créer un schéma de la progression que j'imagine pour les joueurs de mon ARG. Cela va m'aider à visualiser mon projet de manière schématique, mais aussi peut-être à présenter mon idée aux autres.
+
+---
+
+J'ai également créé un prototype de logo pour le site des théoriciens du complot.
+
+![Concept art 8](images/consept-art8.png)
+
+---
+
+- **Problèmes rencontrés :**
+- **Prochaine étape :**
+- **Captures / liens :**
+
+##
+
 ### 27/11/2026
 
 - **Ce que j'ai fait :**
@@ -147,6 +200,8 @@ Je n'ai pas rencontré de problèmes techniques, à part ce qui s'est passé ave
 Pour le prochain cours, j'espère pouvoir passer à la réalisation et, dans l'idéal, terminer au moins deux des quatre sites. Je dois encore comprendre comment créer le bot mail, faire les vidéos et développer le jeu.
 
 - **Captures / liens :**
+
+##
 
 ### 25/11/2026
 
@@ -178,6 +233,8 @@ Je dois aussi commencer à créer les autres sites.
 - **Captures / liens :**
   - Dossier 
   [Base theoretique/Scenario](https://github.com/Dana-Dudarenko/DAD-NNN-Dana/blob/main/Base%20theoretique%20-%20Scenario.md)
+  
+##
 
 ### 24/11/2026
 
