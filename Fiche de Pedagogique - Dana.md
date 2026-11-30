@@ -140,7 +140,6 @@ Finalement, j'ai opté pour une simple boucle vidéo avec du code, et ça semble
 
 La raison pour laquelle je voulais obtenir cet effet pixelisé, c'est que j'ai vu un effet similaire dans des jeux vidéo : on voit clairement qu'il s'agit de 3D, mais avec un filtre, le résultat ressemble aussi à une animation en pixel art très complexe. C'est le genre de chose que j'ai pu voir, par exemple, dans **NO SKIN**.
 
----
 
 **Mail bot**
 
@@ -154,23 +153,33 @@ Maintenant, je dois créer une nouvelle adresse e-mail et l'optimiser avec le m�
 
 ![Screenshot 6](images/screenshot6.png)
 
----
+
 **Twine**
 
 Suite à la recommandation de Robin, j'ai commencé à travailler sur Twine afin de créer un schéma de la progression que j'imagine pour les joueurs de mon ARG. Cela va m'aider à visualiser mon projet de manière schématique, mais aussi peut-être à présenter mon idée aux autres.
 
----
 
 J'ai également créé un prototype de logo pour le site des théoriciens du complot.
 
 ![Concept art 8](images/consept-art8.png)
 
----
-
 - **Problèmes rencontrés :**
+
+En général, la plupart des problèmes étaient liés au rendu de l'animation 3D.
+
+Je suis également moins sûre maintenant de pouvoir terminer même la version courte de mon jeu, car cela demande énormément de travail préparatoire. Je veux dire par là que créer le design du site, préparer tous les éléments visuels nécessaires, écrire les textes, les relire pour corriger les fautes de frappe et d'orthographe, puis assembler le tout prend beaucoup plus de temps que de relier tous ces éléments avec du code et tout le reste, alors que c'est justement la partie la plus importante de l'ARG.
+
 - **Prochaine étape :**
+
+Demain, je vais essayer de continuer à travailler sur mon fichier Twine, car je trouve cette technologie fascinante, de créer une bannière pour l'un de mes sites et d'écrire quelques textes supplémentaires dont j'ai besoin.
+
+Je vais également devoir créer une nouvelle adresse Gmail avec un nom approprié, mais je préfère d'abord bien avancer sur mon schéma Twine afin de mieux comprendre quels éléments doivent avoir quels noms.
+
 - **Captures / liens :**
 
+[Recherche/References + Glossaire (eng)](https://github.com/Dana-Dudarenko/DAD-NNN-Dana/blob/main/Recherche%20%20R%C3%A9f%C3%A9rences%20%2B%20Glossaire.md)
+
+[Vidéo animation 3D](https://github.com/Dana-Dudarenko/DAD-NNN-Dana/blob/main/video/video_pyramind.webm)
 ##
 
 ### 27/11/2026
