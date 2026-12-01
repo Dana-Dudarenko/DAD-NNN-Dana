@@ -128,3 +128,15 @@ NO-SKIN is a roguelike game characterized by a horror atmosphere and a smooth ye
 
 // [NO-SKIN by NoEye-Soft](https://noeye-soft.itch.io/no-skin) 
 
+---
+
+* **Site de SSU**
+
+Je me suis inspirée du site du SBU et je l'ai utilisé comme référence pour le site officiel du S3AOU. 
+
+Ça m'a rendue un peu nostalgique. Après tout, les sites officiels se ressemblent généralement partout dans le monde : ils sont minimalistes, directs, contiennent beaucoup d'informations et utilisent souvent la couleur bleue. Mais il y a quand même quelques différences selon le type de structure à laquelle appartient le site, le pays et sa culture. Ce qui caractérise le plus les sites ukrainiens, c'est cette tendance à utiliser les armoiries ukrainiennes dans la conception des logos.
+
+![Ref 3](references/screenshot%203.png)
+![Ref 4](references/screenshot%204.png)
+
+// [SSU](https://ssu.gov.ua/en) 

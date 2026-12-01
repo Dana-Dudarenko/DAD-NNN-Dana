@@ -120,6 +120,36 @@ Je pense qu'une ou deux vidéos, quatre sites, un jeu et un bot mail pourraient 
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+### 01/12/2026
+
+- **Ce que j'ai fait :**
+
+Aujourd'hui, j'ai un peu mis à jour mon fichier Twine, dessiné un concept art et créé un plan pour le site officiel. 
+
+![consept art 9](images/consept-art9.PNG)
+
+J'ai également dessiné une illustration pour les pages « Oh non ! Le site est en maintenance » du site des théoriciens du complot.
+
+![art](images/art1.PNG)
+
+J'ai mis à jour le site de références.
+
+- **Problèmes rencontrés :**
+
+ Aucun problème particulier
+
+- **Prochaine étape :**
+
+Créer une bannière pour les théoriciens du complot et des concepts pour les pages présentant leurs théories.
+Commencer à coder les sites.
+Peut-être faire un storyboard pour la vidéo TikTok.
+
+- **Captures / liens :**
+
+[Recherche/References + Glossaire (eng)](https://github.com/Dana-Dudarenko/DAD-NNN-Dana/blob/main/Recherche%20%20R%C3%A9f%C3%A9rences%20%2B%20Glossaire.md)
+
+##
+
 ### 30/11/2026
 
 - **Ce que j'ai fait :**
