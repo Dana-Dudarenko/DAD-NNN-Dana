@@ -120,6 +120,22 @@ Je pense qu'une ou deux vidéos, quatre sites, un jeu et un bot mail pourraient 
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+### 02/12/2026
+
+- **Ce que j'ai fait :**
+
+J'ai commencé à travailler sur mon site web pour les théoriciens du complot.
+
+![screenshot 9](images/screenshot8.png)
+
+- **Problèmes rencontrés :**
+
+Aucun problème particulier
+
+- **Prochaine étape :**
+- **Captures / liens :**
+
+
 ### 01/12/2026
 
 - **Ce que j'ai fait :**
