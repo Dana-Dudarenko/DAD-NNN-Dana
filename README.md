@@ -20,4 +20,4 @@
 
 #### Mes sites en ligne:
 
-[IPCSS](https://dana-dudarenko.github.io/DAD-NNN-Dana/)
+[IPCSS](https://dana-dudarenko.github.io/DAD-NNN-Dana/IPCSS/)
