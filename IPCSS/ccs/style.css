@@ -1,0 +1,685 @@
+@font-face {
+    font-family: "Geo";
+    src: url("../src/font/Geo-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "Geo";
+    src: url("../src/font/Geo-Italic.ttf") format("truetype");
+    font-style: italic;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "Press";
+    src: url("../src/font/PressStart2P-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "MPLUS";
+    src: url("../src/font/static/MPLUSU-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "MPLUS";
+    src: url("../src/font/static/MPLUSU-Bold.ttf") format("truetype");
+    font-style: normal;
+    font-weight: bold;
+}
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #001d27;
+    color: white;
+    font-family: "Geo", sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* HEADER: shared by all pages */
+
+.header {
+    width: 100%;
+    min-height: 58px;
+    background-color: #2f4b94;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 5px 25px;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #07151b;
+    text-decoration: none;
+    font-size: 25px;
+    white-space: nowrap;
+}
+
+.brand img {
+    width: 55px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-size: 23px;
+    white-space: nowrap;
+
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+/* Small triangles before navigation links */
+
+.navigation a::before {
+    content: "";
+    display: inline-block;
+
+    width: 0;
+    height: 0;
+
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 12px solid #07151b;
+
+    margin-right: 8px;
+    vertical-align: middle;
+
+    transition: transform 0.2s ease;
+}
+
+.navigation a:hover {
+    color: #b6d5ff;
+}
+
+.navigation a:hover::before {
+    transform: rotate(180deg);
+}
+
+
+/* HOMEPAGE: large visual banner at the top */
+
+.hero {
+    width: 100%;
+    min-height: 510px;
+
+    position: relative;
+
+    background-image: url("../src/img/background.PNG");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: flex-start;
+}
+
+.hero-character {
+    position: absolute;
+
+    width: 60%;
+    max-width: 500px;
+
+    left: 15%;
+    top: 7%;
+
+    object-fit: contain;
+}
+
+.hero-title {
+    position: absolute;
+
+    width: 45%;
+    right: 5%;
+    top: 8%;
+
+    text-align: center;
+    color: #6685D6;
+    font-family: "Press";
+}
+
+.hero-title h1 {
+    font-size: clamp(35px, 5vw, 65px);
+    line-height: 0.95;
+    font-weight: 900;
+
+    text-shadow:
+        2px 2px 0 #ffffff,
+        -2px -2px 0 #ffffff,
+        2px -2px 0 #ffffff,
+        -2px 2px 0 #ffffff;
+}
+
+.organization-small {
+    display: block;
+    font-size: 0.45em;
+    margin-bottom: 5px;
+}
+
+.organization-small.society {
+    margin-top: 5px;
+    font-size: 0.35em;
+}
+
+.welcome {
+    color: white;
+    font-size: clamp(25px, 4vw, 40px);
+    font-weight: bold;
+    margin-top: 45px;
+}
+
+
+/* HOMEPAGE: general content area */
+
+main {
+    width: 100%;
+    padding: 30px 4%;
+}
+
+
+/* HOMEPAGE: introductory text */
+
+.introduction {
+    max-width: 1100px;
+    margin: 10px auto 40px;
+
+    font-size: 20px;
+    line-height: 1;
+}
+
+.introduction p {
+    margin-bottom: 15px;
+}
+
+
+/* HOMEPAGE: large image links to other sections */
+
+.main-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+
+    margin: 35px auto 50px;
+}
+
+.image-button {
+    position: relative;
+
+    display: block;
+    width: 45%;
+    max-width: 480px;
+    height: 165px;
+
+    border: 4px solid white;
+    border-radius: 30px;
+    overflow: hidden;
+
+    text-decoration: none;
+
+    transition: border-color 0.2s ease;
+}
+
+/* BUTTON IMAGE */
+
+.image-button img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+    object-fit: cover;
+}
+
+/* BUTTON TEXT */
+
+.image-button span {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-size: clamp(18px, 2.5vw, 30px);
+    font-weight: bold;
+    text-align: center;
+
+    padding: 15px;
+}
+
+/* HOVER */
+
+.image-button:hover {
+    border-color: #a18eff;
+}
+
+
+
+/* HOMEPAGE: decorative divider with a text label */
+
+.page-divider {
+    width: 100%;
+    min-height: 65px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    margin: 35px 0 25px;
+}
+
+.divider-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+
+    left: 0;
+    top: 0;
+}
+
+.page-divider span {
+    position: relative;
+    z-index: 1;
+
+    padding-left: 10%;
+    font-size: 24px;
+    color: white;
+}
+
+
+/* HOMEPAGE: community post preview */
+
+.community-posts {
+    width: 100%;
+    padding: 10px 0 40px;
+}
+
+.post {
+    width: 95%;
+    margin: 0 auto;
+
+    background-color: #d65b69;
+    border: 2px solid white;
+    border-radius: 0 0 30px 30px;
+
+    position: relative;
+}
+
+
+/* POST HEADER */
+
+.post-header {
+    width: 101%;
+    min-height: 48px;
+
+    position: relative;
+    left: -0.5%;
+    top: -12px;
+
+    background-color: #78515e;
+    border: 2px solid white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 5px 20px;
+}
+
+.post-header h2 {
+    font-size: 24px;
+    font-weight: normal;
+}
+
+.post-header time {
+    font-size: 17px;
+}
+
+
+/* POST BODY */
+
+.post-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    padding: 5px 25px 25px;
+}
+
+.post-avatar {
+    width: 130px;
+    height: 130px;
+
+    object-fit: cover;
+
+    border: 2px solid white;
+    border-radius: 12px;
+
+    flex-shrink: 0;
+}
+
+.post-content p {
+    font-size: 22px;
+    line-height: 1.7;
+}
+
+
+/* FOOTER */
+
+.footer {
+    width: 100%;
+    min-height: 85px;
+
+    background-color: #a3d168;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 15px 25px;
+
+    color: #174b9a;
+}
+
+.footer img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.footer p {
+    font-size: 19px;
+}
+
+
+/* HOMEPAGE + SHARED HEADER: adjustments for smaller screens */
+
+@media (max-width: 800px) {
+
+    .header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navigation {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navigation a {
+        font-size: 15px;
+    }
+
+    .hero {
+        min-height: 380px;
+    }
+
+    .hero-character {
+        left: 4%;
+        width: 42%;
+    }
+
+    .hero-title {
+        width: 55%;
+        right: 2%;
+    }
+
+    .welcome {
+        margin-top: 20px;
+    }
+
+    .introduction {
+        font-size: 18px;
+    }
+
+    .main-buttons {
+        gap: 15px;
+    }
+
+    .image-button img {
+        height: 110px;
+    }
+
+    .post-content {
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .hero {
+        min-height: 280px;
+    }
+
+    .hero-title h1 {
+        font-size: 27px;
+    }
+
+    .welcome {
+        font-size: 20px;
+    }
+
+    .post-avatar {
+        width: 90px;
+        height: 90px;
+    }
+
+}
+
+
+
+/* =========================
+   MAINTENANCE PAGES
+   CONNECT + DONATE
+========================= */
+
+/* CONNECT + DONATE: white page background and blue text */
+
+.maintenance-page {
+    background-color: white;
+    color: #2f4b94;
+}
+
+.maintenance-page .connect-page {
+    width: 90%;
+    max-width: 1350px;
+    padding: 0;
+    margin: 70px auto 80px;
+}
+
+/* DONATE: introductory paragraph above the maintenance notice */
+
+.donate-introduction {
+    max-width: 1100px;
+    margin: 0 auto;
+    color: #2f4b94;
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+/* CONNECT + DONATE: shared maintenance title */
+
+.maintenance-heading {
+    text-align: center;
+    color: #2f4b94;
+    margin-bottom: 45px;
+}
+
+.maintenance-heading h1 {
+    font-size: 85px;
+    font-weight: bold;
+    line-height: 1;
+    font-family: "MPLUS";
+}
+
+.maintenance-heading h2 {
+    font-size: 35px;
+    font-weight: normal;
+    margin-top: 12px;
+}
+
+/* CONNECT + DONATE: places the warning panel beside the mascot */
+
+.maintenance-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding-left: 10%;
+}
+
+/* CONNECT + DONATE: yellow warning box */
+
+.maintenance-panel {
+    flex: 1;
+    background-color: #ffcf52;
+    color: #2f4b94;
+    border-radius: 12px;
+}
+
+/* CONNECT + DONATE: text and signature inside the warning box */
+
+.maintenance-message {
+    font-size: 21px;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.maintenance-message p {
+    margin: 0 0 10px;
+    padding: 0 20px;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.maintenance-message .maintenance-signature {
+    margin-top: 35px;
+    margin-bottom: 0;
+}
+
+/* CONNECT + DONATE: mascot image beside the warning box */
+
+.maintenance-mascot {
+    width: 40%;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.maintenance-mascot img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* HOMEPAGE + SHARED HEADER: adjustments for smaller screens */
+
+
+@media (max-width: 800px) {
+
+    .maintenance-page .maintenance-heading h1 {
+        font-size: 60px;
+    }
+
+    .maintenance-page .maintenance-heading h2 {
+        font-size: 27px;
+    }
+
+    .maintenance-layout {
+        gap: 15px;
+    }
+
+    .maintenance-message {
+        font-size: 18px;
+    }
+
+    .maintenance-mascot {
+        width: 35%;
+    }
+
+}
+@media (max-width: 550px) {
+
+    .maintenance-page .connect-page {
+        margin: 35px auto;
+    }
+
+    .maintenance-page .maintenance-heading h1 {
+        font-size: 48px;
+    }
+
+    .maintenance-page .maintenance-heading h2 {
+        font-size: 22px;
+    }
+
+    .maintenance-layout {
+        flex-direction: column;
+    }
+
+    .maintenance-mascot {
+        width: 80%;
+    }
+
+}
+
+
+
+/* =========================
+   SHARED ELEMENTS
+========================= */
+
+/* Reusable horizontal line between sections or blocks of content. */
+
+.divider {
+    width: 100%;
+    height: 2px;
+    background-color: #2f4b94;
+    margin: 40px auto;
+}
+
+/* Highlights the navigation link for the page currently being viewed.
+   Add class="active" to only the current page's link in each HTML file. */
+
+.navigation a.active {
+    color: #ffcf52;
+}
+
+.navigation a.active::before {
+    border-top-color: #ffcf52;
+}
