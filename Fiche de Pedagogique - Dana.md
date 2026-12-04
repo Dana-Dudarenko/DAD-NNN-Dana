@@ -120,13 +120,35 @@ Je pense qu'une ou deux vidéos, quatre sites, un jeu et un bot mail pourraient 
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+### 04/12/2026
+
+- **Ce que j'ai fait :**
+
+Aujourd'hui, j'ai travaillé sur le site de l'IPCSS et sur mon scénario Twine. J'ai ajouté deux pages au site de l'IPCSS et je les ai mises en ligne ici. Je vais peut-être encore travailler sur la police et le positionnement des éléments, mais pour l'instant, ça fonctionne. 
+
+![screenshot 9](images/screenshot9.png)
+![screenshot 10](images/screenshot10.png)
+
+- **Problèmes rencontrés :**
+
+Aucun problème particulier
+
+- **Prochaine étape :**
+
+J'ai à la fois peur et hâte de commencer à créer les pages « ABOUT US » et « CHAT ».
+Je vais essayer de terminer mon Twine et de faire le storyboard de la vidéo TikTok ce week-end.
+
+- **Captures / liens :**
+[IPCSS](https://dana-dudarenko.github.io/DAD-NNN-Dana/IPCSS/index.html)
+
+
 ### 02/12/2026
 
 - **Ce que j'ai fait :**
 
 J'ai commencé à travailler sur mon site web pour les théoriciens du complot.
 
-![screenshot 9](images/screenshot8.png)
+![screenshot 8](images/screenshot8.png)
 
 - **Problèmes rencontrés :**
 
@@ -134,7 +156,6 @@ Aucun problème particulier
 
 - **Prochaine étape :**
 - **Captures / liens :**
-
 
 ### 01/12/2026
 
