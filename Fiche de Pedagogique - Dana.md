@@ -120,6 +120,23 @@ Je pense qu'une ou deux vidéos, quatre sites, un jeu et un bot mail pourraient 
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+### 07/12/2026
+
+- **Ce que j'ai fait :**
+
+J'ai presque terminé le site de l'IPCSS ! En gros, tout est fait, il reste juste quelques bugs à corriger, mais dans l'ensemble, ça fonctionne. J'ai commencé à travailler sur ma présentation cette vendredi. J'ai décidé de créer une affiche avec un QR code et un lien caché vers le site officiel. Je vais essayer de la faire chez moi et de l'imprimer demain avec mes images pour la présentation. J'ai également travaillé sur mon fichier Twine.
+
+- **Problèmes rencontrés :**
+
+Aucun problème particulier
+
+- **Prochaine étape :**
+
+Demain, je prévois de créer les deux sites qu'il me reste. Ça devrait aller assez vite, car ils sont tous les deux beaucoup moins complexes. Je vais également créer les adresses e-mail nécessaires et coder les sites.
+
+- **Captures / liens :**
+
+
 ### 04/12/2026
 
 - **Ce que j'ai fait :**
