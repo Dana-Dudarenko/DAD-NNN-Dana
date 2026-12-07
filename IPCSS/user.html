@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IPCSS - User Profile</title>
+
+    <link rel="stylesheet" href="ccs/style.css">
+    <script src="js/user.js" defer></script>
+</head>
+
+<body class="profile-page">
+
+    <!-- MAIN WEBSITE HEADER -->
+    <header class="header">
+
+        <a href="index.html" class="brand">
+            <img src="src/img/logo.png" alt="IPCSS logo">
+            <span>IPCSS</span>
+        </a>
+
+        <nav class="navigation">
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="donate.html">DONATE</a>
+            <a href="connect.html">CONNECT</a>
+        </nav>
+
+    </header>
+
+
+    <!-- USER PROFILE -->
+    <main class="profile-container">
+
+        <section class="profile-card">
+
+            <div class="profile-top">
+
+                <img
+                    src="images/avatar.PNG"
+                    alt="User profile picture"
+                    class="profile-avatar"
+                >
+
+                <div class="profile-information">
+
+                    <h1>NAME</h1>
+
+                    <p class="registration-date">
+                        Registered: 02 December 2026
+                    </p>
+
+                </div>
+
+                <!-- USER ROLE -->
+                <div class="profile-role user-role">
+                    USER
+                </div>
+
+            </div>
+
+
+            <!-- ONLINE STATUS -->
+            <div class="profile-status">
+                <span class="status-indicator" id="status-indicator"></span>
+                <span id="online-status">Checking status...</span>
+            </div>
+
+
+            <!-- DESCRIPTION -->
+            <div class="profile-description">
+
+                <h2>ABOUT ME</h2>
+
+                <p>
+                    Hello! Welcome to my profile. I am a member of the
+                    IPCSS community and have been interested in the
+                    Pyramind phenomenon for quite some time.
+                </p>
+
+                <p>
+                    I enjoy reading other people's theories, sharing
+                    information and discussing everything related to
+                    our community.
+                </p>
+
+            </div>
+
+
+            <!-- PAGE DIVIDER -->
+            <div class="profile-divider"></div>
+
+
+            <!-- ARTICLES -->
+            <section class="profile-articles">
+
+                <h2>MY ARTICLES</h2>
+
+                <a href="article.html" class="article-link">
+                    <span>My first article</span>
+                    <span class="article-arrow">→</span>
+                </a>
+
+                <a href="article.html" class="article-link">
+                    <span>Another interesting discovery</span>
+                    <span class="article-arrow">→</span>
+                </a>
+
+            </section>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
