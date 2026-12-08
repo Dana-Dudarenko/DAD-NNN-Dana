@@ -120,6 +120,38 @@ Je pense qu'une ou deux vidéos, quatre sites, un jeu et un bot mail pourraient 
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+### 08/12/2026
+
+- **Ce que j'ai fait :**
+
+Aujourd'hui, j'ai travaillé sur le site du S3AOU : j'ai créé la première page et je l'ai mise en ligne.
+
+![screenshot 11](images/screenshot11.png)
+
+J'ai également travaillé sur le site du NIEARU, mais il est plus complexe en raison de son importance dans l'ARG. Il est censé avoir l'apparence d'un site corrompu de manière assez caricaturale, mais qui reste quand même plus ou moins sérieux, comme s'il avait été sous l'influence de « quelqu'un ». J'essaie d'utiliser les connaissances que j'ai acquises en première et deuxième année, mais c'est encore un peu compliqué, car je n'ai pas vraiment de concept précis à 100 % sur ce à quoi le site devrait ressembler. Je vais donc adopter la méthode « on essaie et on verra bien ce que ça donne ».
+
+![screenshot 12](images/screenshot12.png)
+
+
+J'ai également travaillé sur mon affiche pour le rendu de vendredi.
+
+![poster wip](images/Poster%20wip.png)
+
+
+- **Problèmes rencontrés :**
+
+Aucun problème particulier.
+
+- **Prochaine étape :**
+
+Je dois peut-être ajouter quelques pages supplémentaires au site du S3AOU, corriger certaines choses sur le site de l'IPCSS, terminer celui du NIEARU et m'assurer que les trois sites sont bien adaptés aux téléphones. Je dois aussi créer une adresse e-mail et y ajouter un code qui fonctionne correctement.
+
+Je pense que je pourrai terminer tout ça à temps. S'il me reste du temps, je travaillerai sur le storyboard et je créerai un jeu à recevoir, mais ce n'est pas vraiment probable.
+
+- **Captures / liens :**
+
+[S3AOU](https://dana-dudarenko.github.io/DAD-NNN-Dana/S3AOU/)
+
 ### 07/12/2026
 
 - **Ce que j'ai fait :**
@@ -128,7 +160,7 @@ J'ai presque terminé le site de l'IPCSS ! En gros, tout est fait, il reste just
 
 - **Problèmes rencontrés :**
 
-Aucun problème particulier
+Aucun problème particulier.
 
 - **Prochaine étape :**
 
@@ -148,7 +180,7 @@ Aujourd'hui, j'ai travaillé sur le site de l'IPCSS et sur mon scénario Twine. 
 
 - **Problèmes rencontrés :**
 
-Aucun problème particulier
+Aucun problème particulier.
 
 - **Prochaine étape :**
 
@@ -169,7 +201,7 @@ J'ai commencé à travailler sur mon site web pour les théoriciens du complot.
 
 - **Problèmes rencontrés :**
 
-Aucun problème particulier
+Aucun problème particulier.
 
 - **Prochaine étape :**
 - **Captures / liens :**
