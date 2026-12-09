@@ -1345,3 +1345,93 @@ main {
     display: inline-block;
     margin-left: 5px;
 }
+
+/* REGISTRATION ALERT */
+
+.chat-alert {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 90%;
+    max-width: 1150px;
+    margin: 25px auto 0;
+    padding: 15px 20px;
+
+    background-color: #a3d168;
+    color: #174b9a;
+
+    border: 2px solid white;
+    border-radius: 8px;
+
+    font-size: 19px;
+    line-height: 1.4;
+}
+
+.alert-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 28px;
+    height: 28px;
+
+    border: 2px solid #174b9a;
+    border-radius: 50%;
+
+    font-weight: bold;
+}
+
+/* RULES DROPDOWN */
+
+.rules-dropdown {
+    position: relative;
+}
+
+.rules-button {
+    display: block;
+    padding: 10px 22px;
+    background-color: #a64fae;
+    border: 3px solid #001d27;
+    color: #001d27;
+    font-family: "Geo", sans-serif;
+    font-size: 25px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.rules-button::-webkit-details-marker {
+    display: none;
+}
+
+.rules-arrow {
+    display: inline-block;
+    margin-left: 5px;
+    transition: transform 0.3s;
+}
+
+.rules-dropdown[open] .rules-arrow {
+    transform: rotate(180deg);
+}
+
+.rules-panel {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 10;
+    width: 280px;
+    padding: 20px;
+    background-color: white;
+    color: #2f4b94;
+    border: 2px solid #2f4b94;
+}
+
+.rules-panel h2 {
+    margin-bottom: 10px;
+}
+
+.rules-panel ol {
+    padding-left: 25px;
+    line-height: 1.6;
+}
