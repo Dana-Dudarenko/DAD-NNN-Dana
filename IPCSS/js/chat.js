@@ -9,12 +9,11 @@ const rulesButton = document.getElementById("rules-button");
 const rulesPanel = document.getElementById("rules-panel");
 
 rulesButton.addEventListener("click", () => {
-    const isOpen = rulesButton.getAttribute("aria-expanded") === "true";
+    const isOpen = rulesPanel.classList.contains("open");
 
+    rulesPanel.classList.toggle("open");
     rulesButton.setAttribute("aria-expanded", !isOpen);
-    rulesPanel.hidden = isOpen;
 });
-
 
 // CHAT DATA
 // Add new chats and messages here later.

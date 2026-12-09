@@ -1397,34 +1397,8 @@ main {
 
 /* RULES DROPDOWN */
 
-.rules-dropdown {
+.rules-container {
     position: relative;
-}
-
-.rules-button {
-    display: block;
-    padding: 10px 22px;
-    background-color: #a64fae;
-    border: 3px solid #001d27;
-    color: #001d27;
-    font-family: "Geo", sans-serif;
-    font-size: 25px;
-    cursor: pointer;
-    list-style: none;
-}
-
-.rules-button::-webkit-details-marker {
-    display: none;
-}
-
-.rules-arrow {
-    display: inline-block;
-    margin-left: 5px;
-    transition: transform 0.3s;
-}
-
-.rules-dropdown[open] .rules-arrow {
-    transform: rotate(180deg);
 }
 
 .rules-panel {
@@ -1432,10 +1406,22 @@ main {
     top: 100%;
     right: 0;
     z-index: 10;
+
     width: 280px;
-    padding: 20px;
+    max-height: 0;
+    overflow: hidden;
+
+    padding: 0 20px;
     background-color: white;
     color: #2f4b94;
+
+    border: 0;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+}
+
+.rules-panel.open {
+    max-height: 200px;
+    padding: 20px;
     border: 2px solid #2f4b94;
 }
 
@@ -1446,4 +1432,14 @@ main {
 .rules-panel ol {
     padding-left: 25px;
     line-height: 1.6;
+}
+
+.rules-arrow {
+    display: inline-block;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+}
+
+.rules-button[aria-expanded="true"] .rules-arrow {
+    transform: rotate(180deg);
 }
