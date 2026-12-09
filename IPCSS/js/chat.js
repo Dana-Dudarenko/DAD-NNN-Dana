@@ -63,7 +63,7 @@ const chats = {
 
             {
                 author: "villainghoust",
-                avatar: "A",
+                avatar: "V",
                 date: "15/11/2026",
                 text: [
                     "Hi everyone !!"
@@ -72,7 +72,7 @@ const chats = {
 
             {
                 author: "JohnSansaparilla",
-                avatar: "M",
+                avatar: "J",
                 date: "15/11/2026",
                 text: [
                     "Jeez it's been so long",
