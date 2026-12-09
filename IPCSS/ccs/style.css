@@ -33,6 +33,13 @@
     font-weight: bold;
 }
 
+@font-face {
+    font-family: "IndieF";
+    src: url("../src/font/IndieFlower-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: normal;
+}
+
 /* GENERAL SETTINGS */
 
 * {
@@ -237,6 +244,7 @@ main {
     width: 45%;
     max-width: 480px;
     height: 165px;
+    font-family: "IndieF";
 
     border: 4px solid white;
     border-radius: 30px;
