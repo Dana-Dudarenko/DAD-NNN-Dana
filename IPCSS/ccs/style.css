@@ -1466,3 +1466,19 @@ main {
     height: 35px;
     object-fit: contain;
 }
+
+/* COMMUNITY POSTS SPACING */
+.community-posts {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* DIFFERENT POST COLORS */
+.community-posts .post-link:nth-child(odd) .post {
+    background-color: #002f3b;
+}
+
+.community-posts .post-link:nth-child(even) .post {
+    background-color: #174052;
+}
