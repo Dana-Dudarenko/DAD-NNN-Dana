@@ -1265,7 +1265,19 @@ main {
     }
 
     .chat-heading-title h1 {
-        font-size: 30px;
+   
+        font-family: "Press";
+        font-size: clamp(35px, 5vw, 65px);
+        line-height: 0.95;
+        font-weight: 900;
+
+        text-shadow:
+            2px 2px 0 #ffffff,
+            -2px -2px 0 #ffffff,
+            2px -2px 0 #ffffff,
+            -2px 2px 0 #ffffff;
+
+
     }
 
     .rules-button {
