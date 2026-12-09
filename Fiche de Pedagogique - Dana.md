@@ -120,6 +120,22 @@ Je pense qu'une ou deux vidéos, quatre sites, un jeu et un bot mail pourraient 
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
+### 09/12/2026
+
+- **Ce que j'ai fait :**
+
+Aujourd’hui, j’ai travaillé sur mes sites et mon affiche, et j’ai aussi passé l’examen (je ne sais pas trop comment ça s’est passé).
+
+- **Problèmes rencontrés :**
+
+Aucun problème particulier.
+
+- **Prochaine étape :**
+
+Le prochain cours sera consacré au rendu.
+
+- **Captures / liens :**
+
 ### 08/12/2026
 
 - **Ce que j'ai fait :**
