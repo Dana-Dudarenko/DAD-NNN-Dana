@@ -1245,7 +1245,27 @@ main {
     .profile-description p {
         font-size: 17px;
     }
+
+    .chat-heading {
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    .chat-heading-drawing {
+        width: 65px;
+        height: 60px;
+    }
+
+    .chat-heading-title h1 {
+        font-size: 30px;
+    }
+
+    .rules-button {
+        font-size: 19px;
+        padding: 7px 14px;
+    }
 }
+
 
 .post-link {
     display: block;
@@ -1255,4 +1275,65 @@ main {
 
 .post-link:hover .post {
     outline: 2px solid #ffcf52;
+}
+
+/* ==========================
+   COMMUNITY CHATS HEADER
+========================== */
+
+.chat-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    width: 100%;
+    min-height: 105px;
+    padding: 10px 2%;
+
+    background-color: #2f4b94;
+    border-bottom: 3px solid white;
+}
+
+.chat-heading-title {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.chat-heading-title h1 {
+    margin: 0;
+    color: white;
+    font-family: "Geo", sans-serif;
+    font-size: clamp(30px, 5vw, 65px);
+    font-weight: normal;
+}
+
+.chat-heading-drawing {
+    display: block;
+    width: 100px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.rules-button {
+    padding: 10px 22px;
+
+    background-color: #a64fae;
+    border: 3px solid #001d27;
+
+    color: #001d27;
+    font-family: "Geo", sans-serif;
+    font-size: 25px;
+
+    cursor: pointer;
+}
+
+.rules-button:hover {
+    background-color: #c47aca;
+}
+
+.rules-arrow {
+    display: inline-block;
+    margin-left: 5px;
 }
