@@ -1443,3 +1443,26 @@ main {
 .rules-button[aria-expanded="true"] .rules-arrow {
     transform: rotate(180deg);
 }
+
+/* CHAT WARNING */
+.chat-warning {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    width: 100%;
+    padding: 15px 20px;
+
+    background-color: #ffcf52;
+    color: #001d27;
+
+    font-size: 18px;
+    text-align: center;
+}
+
+.chat-warning img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
