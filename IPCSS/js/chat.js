@@ -53,10 +53,26 @@ const chats = {
             {
                 author: "CarrolBell",
                 avatar: "C",
-                date: "15/05/2007",
+                date: "15/11/2026",
                 text: [
-                    "Welcome to the IPCSS news chat.",
-                    "Important community announcements will be posted here."
+                    "We're finally back online!",
+                    "Sorry for all that mess guys. We gonna try to restore as much data as possible",
+                    "It's gonna take some time tho."
+                ]
+
+                author: "villainghoust",
+                avatar: "A",
+                date: "15/11/2026",
+                text: [
+                    "Hi everyone !!"
+                ]
+
+                author: "JohnSansaparilla",
+                avatar: "M",
+                date: "15/11/2026",
+                text: [
+                    "Jeez it's been so long",
+                    "I'm so happy to see yall again"
                 ]
             }
         ]
