@@ -59,14 +59,18 @@ const chats = {
                     "Sorry for all that mess guys. We gonna try to restore as much data as possible",
                     "It's gonna take some time tho."
                 ]
+            },
 
+            {
                 author: "villainghoust",
                 avatar: "A",
                 date: "15/11/2026",
                 text: [
                     "Hi everyone !!"
                 ]
+            },
 
+            {
                 author: "JohnSansaparilla",
                 avatar: "M",
                 date: "15/11/2026",
