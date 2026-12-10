@@ -433,7 +433,7 @@ main {
 
 /* HOMEPAGE + SHARED HEADER: adjustments for smaller screens */
 
-@media (max-width: 800px) {
+@media (max-width: 600px) {
 
     .header {
         flex-wrap: wrap;
@@ -619,7 +619,7 @@ main {
 /* HOMEPAGE + SHARED HEADER: adjustments for smaller screens */
 
 
-@media (max-width: 800px) {
+@media (max-width: 600px) {
 
     .maintenance-page .maintenance-heading h1 {
         font-size: 60px;
@@ -1020,7 +1020,7 @@ main {
 
 /* MOBILE */
 
-@media (max-width: 750px) {
+@media (max-width: 600px) {
 
     .chat-layout {
         grid-template-columns: 1fr;
