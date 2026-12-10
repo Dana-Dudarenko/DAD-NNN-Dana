@@ -1592,11 +1592,11 @@ main {
 }
 
 .community-posts .post-link:nth-child(4n + 2) .post-header {
-    background-color: #5470bc;
+    background-color: #99e07a;
 }
 
 .community-posts .post-link:nth-child(4n + 3) .post-header {
-    background-color: #99e07a;
+    background-color: #5470bc;
 }
 
 .community-posts .post-link:nth-child(4n) .post-header {
