@@ -501,6 +501,7 @@ main {
 
     .introduction {
         font-size: 18px;
+        margin-top: 10px;
     }
 
     .main-buttons {
