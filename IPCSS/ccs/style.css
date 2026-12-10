@@ -473,15 +473,24 @@ main {
     }
 
     .main-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
         gap: 15px;
     }
 
-    .image-button img {
-        height: 110px;
+    .image-button {
+        width: 100%;
+        max-width: 450px;
+        height: auto;
+        aspect-ratio: 16 / 9;
     }
 
-    .post-content {
-        flex-wrap: wrap;
+    .image-button img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
     }
 
 }
