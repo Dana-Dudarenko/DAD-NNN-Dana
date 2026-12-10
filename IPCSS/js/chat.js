@@ -55,7 +55,7 @@ const chats = {
                 avatar: "B",
                 date: "13/05/2007",
                 text: [
-                    "WE ARZ SO BACK"
+                    "WE ARZ SO BACK",
                     "HIII"
                 ]
             },
@@ -65,7 +65,6 @@ const chats = {
                 date: "13/05/2007",
                 text: [
                     "HELLOOO"
-                  
                 ]
             }
           
