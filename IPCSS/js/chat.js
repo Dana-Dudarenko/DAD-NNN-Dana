@@ -41,7 +41,7 @@ const chats = {
                 text: [
                     "OMG hi!"
                 ]
-            }
+            },
             {
                 author: "froglover",
                 avatar: "B",
@@ -49,7 +49,7 @@ const chats = {
                 text: [
                     "Hellooo"
                 ]
-            }
+            },
             {
                 author: "JohnSansaparilla",
                 avatar: "B",
@@ -58,7 +58,7 @@ const chats = {
                     "WE ARZ SO BACK"
                     "HIII"
                 ]
-            }
+            },
             {
                 author: "Mar1ra",
                 avatar: "B",
