@@ -258,6 +258,7 @@ a {
     .navigation {
         flex-wrap: wrap;
         gap: 15px;
+        font-size: 10px;
     }
 
     .article-page {
