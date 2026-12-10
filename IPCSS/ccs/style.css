@@ -338,7 +338,7 @@ main {
     width: 95%;
     margin: 0 auto;
 
-    background-color: #d65b69;
+    background-color:#002f3b;
     border: 2px solid white;
     border-radius: 0 0 30px 30px;
 
@@ -401,6 +401,35 @@ main {
 .post-content p {
     font-size: 22px;
     line-height: 1.7;
+}
+
+/* COMMUNITY POSTS */
+
+.community-posts {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 100%;
+    padding: 10px 0 40px;
+}
+
+/* POST COLORS */
+
+.community-posts .post-link:nth-child(4n + 1) .post {
+    background-color: #002f3b;
+}
+
+.community-posts .post-link:nth-child(4n + 2) .post {
+    background-color: #174052;
+}
+
+.community-posts .post-link:nth-child(4n + 3) .post {
+    background-color: #254653;
+}
+
+.community-posts .post-link:nth-child(4n) .post {
+    background-color: #343f50;
 }
 
 
@@ -1313,6 +1342,7 @@ main {
 
 .post-link {
     display: block;
+    width: 100%;
     color: inherit;
     text-decoration: none;
 }
@@ -1499,10 +1529,18 @@ main {
 }
 
 /* DIFFERENT POST COLORS */
-.community-posts .post-link:nth-child(odd) .post {
-    background-color: #002f3b;
+.community-posts .post-link:nth-child(4n + 1) .post-header {
+    background-color: #d65b69;
 }
 
-.community-posts .post-link:nth-child(even) .post {
-    background-color: #174052;
+.community-posts .post-link:nth-child(4n + 2) .post-header {
+    background-color: #235568;
+}
+
+.community-posts .post-link:nth-child(4n + 3) .post-header {
+    background-color: #345b70;
+}
+
+.community-posts .post-link:nth-child(4n) .post-header {
+    background-color: #46566b;
 }
