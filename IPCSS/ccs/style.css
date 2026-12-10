@@ -495,7 +495,7 @@ main {
         padding: 5px 7px;
         white-space: nowrap;
     }
-    
+
     .hero {
         min-height: 380px;
     }
@@ -1550,13 +1550,13 @@ main {
 }
 
 .community-posts .post-link:nth-child(4n + 2) .post-header {
-    background-color: #235568;
+    background-color: #d131df;
 }
 
 .community-posts .post-link:nth-child(4n + 3) .post-header {
-    background-color: #345b70;
+    background-color: #448430;
 }
 
 .community-posts .post-link:nth-child(4n) .post-header {
-    background-color: #46566b;
+    background-color: #c8a034;
 }
