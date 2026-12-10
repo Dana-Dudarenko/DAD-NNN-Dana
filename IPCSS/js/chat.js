@@ -109,61 +109,61 @@ const chats = {
             author: "CarolBell",
             avatar: "C",
             date: "15/11/2026",
-            text: "Hey guys !"
+            text: ["Hey guys !"]
         },
         {
             author: "villainghoust",
             avatar: "V",
             date: "15/11/2026",
-            text: "Hi!!!"
+            text: ["Hi!!!"]
         },
         {
             author: "froglover",
             avatar: "F",
             date: "15/11/2026",
-            text: "hello! sorry, i’m stupid, but i’m worried what happened to our pages and messages?"
+            text: ["hello! sorry, i’m stupid, but i’m worried what happened to our pages and messages?"]
         },
         {
             author: "froglover",
             avatar: "F",
             date: "15/11/2026",
-            text: "are they like forever gone or what ?"
+            text: ["are they like forever gone or what ?"]
         },
         {
             author: "froglover",
             avatar: "F",
             date: "15/11/2026",
-            text: "sorry again"
+            text: ["sorry again"]
         },
         {
             author: "CarolBell",
             avatar: "C",
             date: "15/11/2026",
-            text: "You're not stupid, it's a normal question to ask."
+            text: ["You're not stupid, it's a normal question to ask."]
         },
         {
             author: "CarolBell",
             avatar: "C",
             date: "15/11/2026",
-            text: "During the cyberattack, a lot of files were corrupted, and we're restoring them now."
+            text: ["During the cyberattack, a lot of files were corrupted, and we're restoring them now."]
         },
         {
             author: "CarolBell",
             avatar: "C",
             date: "15/11/2026",
-            text: "If you're worried about your pages, don't worry, they're fine. We just need some time to restore the images and links. If you have any screenshots or mockups, or if you want to help, you're welcome to!"
+            text: ["If you're worried about your pages, don't worry, they're fine. We just need some time to restore the images and links. If you have any screenshots or mockups, or if you want to help, you're welcome to!"]
         },
         {
             author: "froglover",
             avatar: "F",
             date: "15/11/2026",
-            text: "oh god, thanks, i was so worried"
+            text: ["oh god, thanks, i was so worried"]
         },
         {
             author: "villainghoust",
             avatar: "V",
             date: "15/11/2026",
-            text: "Youre always worired ! :p"
+            text: ["Youre always worired ! :p"]
         },
         {
             author: "villainghoust",
