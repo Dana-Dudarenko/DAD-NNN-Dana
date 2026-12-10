@@ -1066,20 +1066,41 @@ main {
     gap: 12px;
     min-height: 55px;
     padding: 7px 14px;
-    background-color: #a64fae;
     color: #001d27;
 }
 
-.chat-message:nth-child(4n + 2) .message-header {
+/* USER COLORS */
+
+.message-header[data-author="CarolBell"] {
+    background-color: #b4a537;
+}
+
+.message-header[data-author="mushroomie"] {
     background-color: #cc6655;
 }
 
-.chat-message:nth-child(4n + 3) .message-header {
-    background-color: #416fc5;
+.message-header[data-author="Mar1ra"] {
+    background-color: #c58c41;
 }
 
-.chat-message:nth-child(4n + 4) .message-header {
-    background-color: #c5c6d9;
+.message-header[data-author="blueheadedMeduza"] {
+    background-color: #5559ac;
+}
+
+.message-header[data-author="froglover"] {
+    background-color: #49ba78;
+}
+
+.message-header[data-author="JohnSansaparilla"] {
+    background-color: #559eac;
+}
+
+.message-header[data-author="villainghoust"] {
+    background-color: #603a7e;
+}
+
+.message-header[data-author="n0vembr"] {
+    background-color: #56686b;
 }
 
 /* MESSAGE CONTENT */

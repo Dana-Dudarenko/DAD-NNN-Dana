@@ -395,6 +395,8 @@ function displayChat(chatId) {
 
         const header = document.createElement("div");
         header.classList.add("message-header");
+        
+        header.dataset.author = message.author;
 
         const avatar = document.createElement("div");
         avatar.classList.add("message-avatar");
