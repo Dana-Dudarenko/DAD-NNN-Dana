@@ -302,6 +302,8 @@ main {
     display: flex;
     align-items: center;
 
+    padding-left: 20px;
+
     margin: 35px 0 25px;
 }
 
