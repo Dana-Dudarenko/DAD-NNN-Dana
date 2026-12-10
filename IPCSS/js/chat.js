@@ -26,12 +26,12 @@ const chats = {
 
         messages: [
             {
-                author: "FrogLover45",
-                avatar: "F",
+                author: "CarolBell",
+                avatar: "C",
                 date: "12/05/2007",
                 text: [
-                    "Welcome to Baby's first chat!",
-                    "This is a place for new members to meet and talk."
+                    "Welcome back, people",
+                  
                 ]
             },
             {
@@ -39,9 +39,36 @@ const chats = {
                 avatar: "B",
                 date: "13/05/2007",
                 text: [
-                    "Hello everyone! Happy to see some new faces here."
+                    "OMG hi!"
                 ]
             }
+            {
+                author: "froglover",
+                avatar: "B",
+                date: "13/05/2007",
+                text: [
+                    "Hellooo"
+                ]
+            }
+            {
+                author: "JohnSansaparilla",
+                avatar: "B",
+                date: "13/05/2007",
+                text: [
+                    "WE ARZ SO BACK"
+                    "HIII"
+                ]
+            }
+            {
+                author: "Mar1ra",
+                avatar: "B",
+                date: "13/05/2007",
+                text: [
+                    "HELLOOO"
+                  
+                ]
+            }
+          
         ]
     },
 
