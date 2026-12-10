@@ -169,201 +169,201 @@ const chats = {
             author: "villainghoust",
             avatar: "V",
             date: "15/11/2026",
-            text: "Nothing to worry about !"
+            text:["Nothing to worry about !"]
         },
-        {
+                {
             author: "villainghoust",
             avatar: "V",
             date: "15/11/2026",
-            text: "worried*"
+            text: ["worried*"]
         },
         {
             author: "blueheadedMeduza",
             avatar: "B",
             date: "15/11/2026",
-            text: "how do you think, how much time will it take to restore all the data? is it even possible"
+            text: ["how do you think, how much time will it take to restore all the data? is it even possible"]
         },
         {
             author: "CarolBell",
             avatar: "C",
             date: "15/11/2026",
-            text: "I'm not sure, really. It can take months. Some pages are more corrupted than others, especially the chat messages."
+            text: ["I'm not sure, really. It can take months. Some pages are more corrupted than others, especially the chat messages."]
         },
         {
             author: "mushroomie",
             avatar: "M",
             date: "15/11/2026",
-            text: "NOOO NOT THE CHAT"
+            text: ["NOOO NOT THE CHAT"]
         },
         {
             author: "mushroomie",
             avatar: "M",
             date: "15/11/2026",
-            text: "THE MEMES"
+            text: ["THE MEMES"]
         },
         {
             author: "mushroomie",
             avatar: "M",
             date: "15/11/2026",
-            text: "NOOOOO"
+            text: ["NOOOOO"]
         },
         {
             author: "villainangel",
             avatar: "V",
             date: "15/11/2026",
-            text: "NOOOOO"
+            text: ["NOOOOO"]
         },
         {
             author: "Mar1ra",
             avatar: "M",
             date: "15/11/2026",
-            text: "Yo, nolan sais that he was kicked out mid cyberattack and now he can’t reconnect cuz connect is closed."
+            text: ["Yo, nolan sais that he was kicked out mid cyberattack and now he can’t reconnect cuz connect is closed."]
         },
         {
             author: "CarolBell",
             avatar: "C",
             date: "15/11/2026",
-            text: "Tell him we're very sorry. We'll bring back Connect as soon as we're sure that data transfer is secure."
+            text: ["Tell him we're very sorry. We'll bring back Connect as soon as we're sure that data transfer is secure."]
         },
         {
             author: "Mar1ra",
             avatar: "M",
             date: "15/11/2026",
-            text: "Gotcha"
+            text: ["Gotcha"]
         },
         {
             author: "blueheadedMeduza",
             avatar: "B",
             date: "15/11/2026",
-            text: "Nolan’s overboard loool"
+            text: ["Nolan’s overboard loool"]
         },
         {
             author: "mushroomie",
             avatar: "M",
             date: "15/11/2026",
-            text: "you know that he can read your messages right ???"
+            text: ["you know that he can read your messages right ???"]
         },
         {
             author: "villainghoust",
             avatar: "V",
             date: "15/11/2026",
-            text: "LOOOOOL"
+            text: ["LOOOOOL"]
         },
         {
             author: "blueheadedMeduza",
             avatar: "B",
             date: "15/11/2026",
-            text: "I know, that’s my intend phphpg"
+            text: ["I know, that’s my intend phphpg"]
         },
         {
             author: "blueheadedMeduza",
             avatar: "B",
             date: "15/11/2026",
-            text: "Loser"
+            text: ["Loser"]
         },
         {
             author: "Mar1ra",
             avatar: "M",
             date: "15/11/2026",
-            text: "He sais “Screw you”"
+            text: ["He sais “Screw you”"]
         },
         {
             author: "Mar1ra",
             avatar: "M",
             date: "15/11/2026",
-            text: "I’m on your side tho"
+            text: ["I’m on your side tho"]
         },
         {
             author: "mushroomie",
             avatar: "M",
             date: "15/11/2026",
-            text: "LOOOOOOOL"
+            text: ["LOOOOOOOL"]
         },
         {
             author: "froglover",
             avatar: "F",
             date: "15/11/2026",
-            text: "Psfpddfosfoerogêzpfe"
+            text: ["Psfpddfosfoerogêzpfe"]
         },
         {
             author: "villainghoust",
             avatar: "V",
             date: "15/11/2026",
-            text: "ahzhaahaha pph"
+            text: ["ahzhaahaha pph"]
         },
         {
             author: "JohnSarsaparilla",
             avatar: "J",
             date: "15/11/2026",
-            text: "FrogLover casually having a stroke"
+            text: ["FrogLover casually having a stroke"]
         },
         {
             author: "froglover",
             avatar: "F",
             date: "15/11/2026",
-            text: "IT4S ME LAUGHING"
+            text: ["IT4S ME LAUGHING"]
         },
         {
             author: "Mar1ra",
             avatar: "M",
             date: "15/11/2026",
-            text: "lol !!"
+            text: ["lol !!"]
         },
         {
             author: "JohnSarsaparilla",
             avatar: "J",
             date: "15/11/2026",
-            text: "phphpgphp"
+            text: ["phphpgphp"]
         },
         {
             author: "n0vembr",
             avatar: "N",
             date: "15/11/2026",
-            text: "Did anyone else notice how weird the NIEARU site is? I understand the whole cyberattack deal and all, but jeez, what do you even do to the code to make it end up like that?"
+            text: ["Did anyone else notice how weird the NIEARU site is? I understand the whole cyberattack deal and all, but jeez, what do you even do to the code to make it end up like that?"]
         },
         {
             author: "JohnSarsaparilla",
             avatar: "J",
             date: "15/11/2026",
-            text: "just looked up"
+            text: ["just looked up"]
         },
         {
             author: "JohnSarsaparilla",
             avatar: "J",
             date: "15/11/2026",
-            text: "Someone ate the code loool."
+            text: ["Someone ate the code loool."]
         },
         {
             author: "blueheadedMeduza",
             avatar: "B",
             date: "15/11/2026",
-            text: "Maybe huckers left some virus? Maybe there was some important info russians was trying to get and whatever was their method of obtaining that, it’s fucked up the site layout."
+            text: ["Maybe huckers left some virus? Maybe there was some important info russians was trying to get and whatever was their method of obtaining that, it’s fucked up the site layout."]
         },
         {
             author: "Mar1ra",
             avatar: "M",
             date: "15/11/2026",
-            text: "It’s not really just styles isn’t it. The text itself is weird."
+            text: ["It’s not really just styles isn’t it. The text itself is weird."]
         },
         {
             author: "n0vembr",
             avatar: "N",
             date: "15/11/2026",
-            text: "Maybe it's worth looking into."
+            text: ["Maybe it's worth looking into."]
         },
         {
             author: "JohnSarsaparilla",
             avatar: "J",
             date: "15/11/2026",
-            text: "Yeah, dude, can’t wait to play word chain with niaru"
+            text: ["Yeah, dude, can’t wait to play word chain with niaru"]
         },
         {
             author: "JohnSarsaparilla",
             avatar: "J",
             date: "15/11/2026",
-            text: "Niearu*"
+            text: ["Niearu*"]
         }
-    
+        
         ]
 
     }
@@ -426,6 +426,9 @@ function displayChat(chatId) {
         messagesContainer.appendChild(messageElement);
 
     });
+
+      // Automatically scroll to the newest message
+    messagesContainer.scrollTop = messagesContainer.scrollHeight;
 
 }
 
