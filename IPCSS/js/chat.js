@@ -104,7 +104,7 @@ const chats = {
                     "Jeez it's been so long",
                     "I'm so happy to see yall again"
                 ]
-            }
+            },
              {
             author: "CarolBell",
             avatar: "C",
