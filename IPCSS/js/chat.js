@@ -77,7 +77,7 @@ const chats = {
 
         messages: [
             {
-                author: "CarrolBell",
+                author: "CarolBell",
                 avatar: "C",
                 date: "15/11/2026",
                 text: [
@@ -292,7 +292,7 @@ const chats = {
             text: ["ahzhaahaha pph"]
         },
         {
-            author: "JohnSarsaparilla",
+            author: "JohnSansaparilla",
             avatar: "J",
             date: "15/11/2026",
             text: ["FrogLover casually having a stroke"]
@@ -310,7 +310,7 @@ const chats = {
             text: ["lol !!"]
         },
         {
-            author: "JohnSarsaparilla",
+            author: "JohnSansaparilla",
             avatar: "J",
             date: "15/11/2026",
             text: ["phphpgphp"]
@@ -322,13 +322,13 @@ const chats = {
             text: ["Did anyone else notice how weird the NIEARU site is? I understand the whole cyberattack deal and all, but jeez, what do you even do to the code to make it end up like that?"]
         },
         {
-            author: "JohnSarsaparilla",
+            author: "JohnSansaparilla",
             avatar: "J",
             date: "15/11/2026",
             text: ["just looked up"]
         },
         {
-            author: "JohnSarsaparilla",
+            author: "JohnSansaparilla",
             avatar: "J",
             date: "15/11/2026",
             text: ["Someone ate the code loool."]
@@ -352,7 +352,7 @@ const chats = {
             text: ["Maybe it's worth looking into."]
         },
         {
-            author: "JohnSarsaparilla",
+            author: "JohnSansaparilla",
             avatar: "J",
             date: "15/11/2026",
             text: ["Yeah, dude, can’t wait to play word chain with niaru"]
