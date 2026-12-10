@@ -208,7 +208,7 @@ const chats = {
             text: ["NOOOOO"]
         },
         {
-            author: "villainangel",
+            author: "villainghoust",
             avatar: "V",
             date: "15/11/2026",
             text: ["NOOOOO"]
@@ -358,7 +358,7 @@ const chats = {
             text: ["Yeah, dude, can’t wait to play word chain with niaru"]
         },
         {
-            author: "JohnSarsaparilla",
+            author: "JohnSansaparilla",
             avatar: "J",
             date: "15/11/2026",
             text: ["Niearu*"]
