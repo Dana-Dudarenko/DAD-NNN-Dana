@@ -56,17 +56,38 @@ Tous ces éléments seront reliés entre eux par des énigmes cryptiques et des 
 #### Thématiques de recherche
 
 - **Thématiques que vous souhaitez explorer :**
-- **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :** add later
+
+Ce projet explore les thèmes de la mémoire, de la déformation des souvenirs, des traumatismes et des mécanismes de défense psychologiques.
+
+- **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :** 
+
+Mon père a eu un AVC. Il a oublié presque tout ce qui faisait de lui la personne que nous connaissions. C'était comme si, en tant que personne, il était mort avant même que son corps ne meure, ce qui est arrivé deux ans plus tard.
+Depuis, je me suis intéressée de manière presque obsessionnelle aux différents médias qui abordent les thèmes de la mémoire, du temps, de la psychologie et des maladies qui affectent la mémoire ou la perception du passé.
+Le temps est un élément important dans ce contexte, car il est lié à la formation et à la perte des souvenirs, ainsi qu'au processus de guérison des traumatismes.
 
 #### Outils et techniques
 
-- **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :** add later
+- **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :** 
+
+Web Studio Code (html, css, js, md), Blender (animation, image), Twine, Inkscape.
+
 - **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :**
+
+Mail bot (Google Scripts)
 
 #### Références artistiques
 
-- **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :** add later
+- **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :** 
+
+Pyramind est un projet qui explore les thèmes de la mémoire, des traumatismes et des différentes manières d'y faire face. À travers une histoire fictive, je souhaite aborder la façon dont un événement bouleversant peut modifier notre perception du monde et influencer nos comportements.
+
+Le format de l'ARG me permet de développer cette histoire autrement qu'à travers un récit linéaire. En utilisant différents médias, comme des sites web, des affiches, des vidéos et des messages électroniques, je cherche à créer un univers qui semble exister en dehors du jeu. Le joueur ne reçoit pas directement toutes les informations : il doit observer, faire des recherches, résoudre des énigmes et construire sa propre compréhension des événements.
+
+Ce projet m'intéresse également pour sa dimension interactive et expérimentale. Je souhaite encourager la curiosité, l'implication et la réflexion, tout en questionnant la frontière entre fiction et réalité.
+
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :**
+
+[Recherche](https://github.com/Dana-Dudarenko/DAD-NNN-Dana/blob/main/Recherche%20%20R%C3%A9f%C3%A9rences%20%2B%20Glossaire.md)
 
 
 
@@ -112,13 +133,119 @@ Tous ces éléments seront reliés entre eux par des énigmes cryptiques et des 
 Je pense qu'une ou deux vidéos, quatre sites, un jeu et un bot mail pourraient suffire. Cela permettrait également d'avoir une présentation visuellement intéressante.
 
 
-## Commentaires et questions
-
-// Avez-vous des questions ou des préoccupations à propos du cours ou de vos projets ? :
 
 ## Journal de bord
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
+
+### 11/12/2026
+
+- **Ce que j'ai fait :**
+
+# Rendu
+
+Le dernier jour du cours était consacré à notre rendu. Je pense que, pour le moment, je suis aussi satisfaite de mon travail que je peux l'être. Je n'ai pas réussi à faire tout ce que je voulais, mais j'ai créé une base assez solide pour continuer à travailler sur ce projet. Il est déjà possible de jouer à l'ARG du début à la fin : depuis la découverte de l'affiche et du site web jusqu'au petit échange avec le bot de messagerie électronique.
+
+Malheureusement, je n'ai pas pu tout présenter pendant mon oral, mais je pense avoir réussi à transmettre suffisamment bien l'idée générale du projet. Donc, je suppose que ça va.
+
+### Pour résumer tout ce que j'ai réalisé pendant ce cours :
+
+#### Les affiches
+
+J'ai créé une affiche qui sert d'introduction au jeu.
+
+![affiche](images/affiche.png)
+
+Au départ, je pensais créer une vidéo TikTok pour faire connaître mon ARG à un public plus large, et je compte toujours le faire. Mais l'idée de créer une affiche ou un flyer que je pourrais cacher à côté de vraies affiches et annonces, afin de lui donner la possibilité de se fondre dans la réalité et peut-être d'attirer un nouveau public, était vraiment bonne (et assez spontanée).
+
+![photo 1](images/photo1.jpg)
+![photo 2](images/photo2.jpg)
+![photo 3](images/photo3.jpg)
+![photo 4](images/photo4.jpg)
+
+Quand mon ARG sera terminé, je vais probablement créer d'autres affiches de différents formats, en français, et les placer un peu partout dans la ville. Juste les laisser se fondre dans le décor. Peut-être que je pourrais même glisser quelques brochures dans un musée d'art ou à l'office de tourisme d'Orléans Val de Loire ? Je ne sais pas trop, mais je pourrais leur expliquer qu'il s'agit de mon jeu et leur demander de les déposer quelque part, à l'écart, où des visiteurs pourraient les remarquer par hasard. Je pourrais peut-être aussi demander la même chose à mes anciens lieux de travail.
+
+Il me reste encore à créer le storyboard de la vidéo, puis à réaliser la vidéo elle-même.
+
+### Le site de l'IPCSS
+
+Ensuite, j'ai « terminé » le site de l'IPCSS. Et par terminé, je veux dire que je l'ai rendu suffisamment fonctionnel pour permettre aux joueurs d'avancer assez loin dans le jeu.
+
+[IPCSS](https://dana-dudarenko.github.io/DAD-NNN-Dana/IPCSS/)
+
+Presque tous les boutons mènent quelque part, il y a déjà quelques informations à découvrir et le chat, qui est nécessaire pour le jeu, fonctionne bien. La version mobile est également fonctionnelle et bien adaptée. ( Pour une raison ou une autre, c'est cette partie qui m'a posé le plus de problèmes. )
+
+![screen mobile 1](images/screenshot-mobile1.jpg)
+![screen mobile 2](images/screenshot-mobile2.jpg)
+
+Je dois encore continuer à travailler sur les pages des utilisateurs, créer leurs scénarios, leurs maquettes et tout le reste. Je vais probablement m'inspirer des archives de GeoCities et de Neocities.
+
+Je vais aussi créer un dépôt GitHub séparé, sans mon nom complet dans son URL, par précaution.
+
+#### Le site du S3AOU
+
+J'ai également créé le site du S3AOU, mais là encore, seulement à un niveau fonctionnel assez basique. Je dois ajouter davantage de pages pour lui donner un aspect plus crédible. Il est déjà adapté aux téléphones.
+
+[S3AOU](https://dana-dudarenko.github.io/DAD-NNN-Dana/S3AOU/)
+
+#### Le site du NIEARU
+
+J'ai mis en ligne le site du NIEARU en dernier. C'est essentiellement une grande énigme qui est censée donner l'impression d'un site corrompu, mais aussi d'un site qui a été fabriqué intentionnellement... comme s'il y avait quelqu'un derrière tout ça.
+
+![screenshot 13](images/screenshot13.png)
+
+[NIEARU](https://dana-dudarenko.github.io/DAD-NNN-Dana/NIEARU/)
+
+Si on regarde attentivement, on peut remarquer qu'un des boutons s'appelle *« Highlight »*. En sélectionnant le texte de la page, on découvre des mots cachés : *« use »*, *« every »* et *« 5th »*. Cela indique au joueur qu'il doit résoudre une petite énigme : compter et noter chaque cinquième caractère du texte.
+
+En suivant cette instruction, il devrait obtenir l'adresse **« epistem0philiacognit0hazard »**.
+
+L'épistémophilie désigne l'amour de la connaissance, tandis qu'un cognitohazard est une information qui peut représenter un danger pour celui qui la découvre. Ensemble, ces deux mots créent une sorte de terme pour désigner l'amour ou l'obsession de connaître quelque chose qui ne devrait pas être connu.
+
+À la fin de la page, la seule chose qui n'est pas corrompue est *« @gmail.com »*. Logiquement, je pense que le joueur devrait comprendre que tout ce qui précède correspond à une adresse e-mail et essayer de lui envoyer un message.
+
+Concernant le site lui-même, il fonctionne sur mobile, mais pas parfaitement. J'aimerais encore corriger quelques petits problèmes. Je devrais peut-être aussi réfléchir à sa version « restaurée ».
+
+L'un des avantages d'un ARG, c'est que le jeu se déroule en temps réel. Je peux ajouter de nouveaux éléments et modifier les anciens, puis expliquer ces changements par une « restauration des données » après la cyberattaque.
+
+#### Le bot de messagerie électronique
+
+Enfin, j'ai créé une nouvelle adresse Gmail et écrit un code pour la faire fonctionner.
+
+Voici comment ça marche :
+
+Lorsque vous envoyez votre premier message à cette adresse, vous recevez une réponse automatique. Cela ne se produit qu'une seule fois par conversation. Donc, peu importe ce que vous écrivez ensuite, vous ne recevrez aucune autre réponse ni répétition du même message, sauf si vous utilisez un mot-clé.
+
+Vous pouvez recevoir la même réponse en ouvrant une nouvelle conversation. Mais si vous commencez directement par écrire un mot-clé, le bot l'ignorera et vous enverra quand même le premier message d'introduction.
+
+De cette manière, les joueurs sont encouragés à avoir au moins un premier échange avec le bot, avant de chercher à utiliser les mots-clés. Ou quelque chose comme ça.
+
+Ensuite, si vous écrivez un mot-clé, le bot vous félicite pour être arrivé aussi loin dans le jeu. Pour le moment, c'est tout ce qu'il fait.
+
+![screenshot 14](images/screenshot14.png)
+![screenshot 15](images/screenshot15.png)
+
+### Conclusion
+
+Voilà, c'est tout pour le moment. Je vais évidemment continuer à travailler sur mon projet, puisqu'il fait partie de mon DNA, mais c'est tout pour ce bilan du cours.
+
+Je suis vraiment reconnaissante d'avoir eu ce cours, car il m'a appris une très bonne manière de documenter mon travail, de conserver mes recherches et de les rendre accessibles en ligne. C'est quelque chose de très utile pour les étudiants en DAD.
+
+Honnêtement, je pense que ce serait peut-être intéressant d'avoir un cours comme celui-ci dès la première ou la deuxième année. Il y a tellement de choses que nous aurions déjà pu documenter et garder une trace, ce qui aurait été très utile pour nos bilans précédents et maintenant, au moment de choisir les travaux de première et deuxième année que nous voulons présenter pour notre diplôme.
+
+- **Problèmes rencontrés :**
+
+Avoir ce cours presque tous les jours à la fin du semestre, en plus d'autres matières comme l'histoire, l'anglais et les NFT, était peut-être un peu trop.
+
+Ce n'est pas vraiment un cours magistral, puisque nous avons des dizaines d'autres cours qui demandent déjà notre attention et notre présence. Mais ce n'est pas non plus vraiment un atelier en accès libre, si je ne me trompe pas sur le terme, puisque nous sommes obligés d'être physiquement présents à l'école.
+
+Je trouve ça un peu excessif, car la plupart d'entre nous travaillaient sur leurs propres projets et n'avaient pas forcément besoin d'autant d'aide de la part de l'enseignant. Tous nos progrès étaient publiés en ligne. Peut-être que ce serait plus simple si les personnes qui avaient besoin d'aide ou de conseils pouvaient venir en cours, ou simplement contacter l'enseignant par message ?
+
+Je ne sais pas. Mais nous avons quand même des technologies qui pourraient nous éviter de perdre du temps à nous préparer et à faire trente minutes de trajet en bus, juste pour faire exactement la même chose que nous aurions pu faire seuls à l'école, puis nous retrouver à nous inquiéter de ne pas avoir assez de temps pour manger avant le cours suivant.
+
+Mais je ne suis pas enseignante, et il y a peut-être quelque chose dans la psychologie des étudiants qui empêche ce genre de fonctionnement. Peut-être des séquelles des confinements liés au Covid ? Peut-être que certains étudiants ne travaillent pas s'ils ne sont pas encadrés par un enseignant ? Comme au collège.
+
+##
 
 ### 09/12/2026
 
@@ -134,7 +261,9 @@ Aucun problème particulier.
 
 Le prochain cours sera consacré au rendu.
 
-- **Captures / liens :**
+
+
+##
 
 ### 08/12/2026
 
@@ -153,7 +282,6 @@ J'ai également travaillé sur mon affiche pour le rendu de vendredi.
 
 ![poster wip](images/Poster%20wip.png)
 
-
 - **Problèmes rencontrés :**
 
 Aucun problème particulier.
@@ -167,6 +295,8 @@ Je pense que je pourrai terminer tout ça à temps. S'il me reste du temps, je t
 - **Captures / liens :**
 
 [S3AOU](https://dana-dudarenko.github.io/DAD-NNN-Dana/S3AOU/)
+
+##
 
 ### 07/12/2026
 
@@ -184,6 +314,7 @@ Demain, je prévois de créer les deux sites qu'il me reste. Ça devrait aller a
 
 - **Captures / liens :**
 
+##
 
 ### 04/12/2026
 
@@ -206,6 +337,7 @@ Je vais essayer de terminer mon Twine et de faire le storyboard de la vidéo Tik
 - **Captures / liens :**
 [IPCSS](https://dana-dudarenko.github.io/DAD-NNN-Dana/IPCSS/index.html)
 
+##
 
 ### 02/12/2026
 
@@ -221,6 +353,8 @@ Aucun problème particulier.
 
 - **Prochaine étape :**
 - **Captures / liens :**
+
+##
 
 ### 01/12/2026
 
@@ -396,9 +530,3 @@ J'ai créé un concept art de Pyramind à partir de photos réelles de Dnipro. J
   - Dossier 
   [Base theoretique/Scenario](https://github.com/Dana-Dudarenko/DAD-NNN-Dana/blob/main/Base%20theoretique%20-%20Scenario.md)
 
-### JJ/MM/AAAA
-
-- **Ce que j'ai fait :**
-- **Problèmes rencontrés :**
-- **Prochaine étape :**
-- **Captures / liens :**
