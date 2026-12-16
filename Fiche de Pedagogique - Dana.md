@@ -12,7 +12,7 @@
 
 ### Présentation personnelle
 
-// Décrivez en quelques phrases vos objectifs à court terme et à long terme, si vous en avez :
+*// Décrivez en quelques phrases vos objectifs à court terme et à long terme, si vous en avez :*
 
 Poursuivre un master dans le domaine du DAD, soit dans une école d’art comme l’ESAD d’Orléans ou l’ESAAIX, soit dans le domaine du game design ou du design graphique à l’ENJMIN. Ensuite, j’aimerais trouver un emploi stable et construire ma carrière dans l’industrie du jeu vidéo ou dans un autre secteur créatif lié au design des médias. Selon la durée et l’issue de la guerre russo-ukrainienne, je pourrais décider de construire ma vie ici, de partir vivre en Allemagne ou de retourner dans mon pays.
 
@@ -95,16 +95,25 @@ Ce projet m'intéresse également pour sa dimension interactive et expérimental
 
 ### Présentation orale d'un sujet artistique ou design (documentation de recherche)
 
-// Sujet choisi, membres du groupe, date de passage et lien vers votre présentation :
+*// Sujet choisi, membres du groupe, date de passage et lien vers votre présentation :*
+
+**Sujet choisi** : Pyramind — création d'un ARG autour de la mémoire, des traumatismes et des mécanismes de défense psychologiques. Récit de la recherche et du parcours du projet.
+
+**Membres du groupe** : Projet individuel.
+
+**Date de passage** : 01/12/2026
+
+**Lien vers la présentation** : Dans la classe.
 
 ### Accrochage de rendu
 
-// Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace :
+*// Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace :*
 
-### Contribution au logiciel
+Pour le rendu, j'avais installé une table à côté de la salle Adalab 1, avec une affiche posée au-dessus et un ordinateur sur lequel le site de l'IPCSS était ouvert.
 
-// Décrivez votre participation à la conception de l'outil commun et votre réflexion sur le sens du logiciel :
+L'idée était de laisser les visiteurs découvrir le projet et explorer les différents éléments par eux-mêmes, sans présenter Pyramind comme une exposition artistique classique. Je voulais plutôt créer une situation dans laquelle ils pouvaient tomber sur le projet et commencer à l'explorer naturellement.
 
+Les affiches faisaient également partie de cette approche. Elles étaient pensées pour se fondre dans leur environnement et se mélanger aux affiches et aux flyers déjà présents dans l'école, plutôt que d'attirer immédiatement l'attention comme des œuvres exposées. L'objectif était de donner l'impression qu'elles faisaient déjà partie de cet univers et qu'elles pouvaient être découvertes par hasard.
 
 
 ## Planification
@@ -136,7 +145,7 @@ Je pense qu'une ou deux vidéos, quatre sites, un jeu et un bot mail pourraient 
 
 ## Journal de bord
 
-Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
+*Ajoutez une entrée à chaque jour de cours, la plus récente en haut.*
 
 ### 11/12/2026
 
